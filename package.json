@@ -12,6 +12,6 @@
         "axios": "^1.6.4",
         "laravel-vite-plugin": "^1.0.0",
         "tailwindcss": "^4.1.0",
-        "vite": "^6.3.4"
+        "vite": "^6.4.6"
     }
 }
